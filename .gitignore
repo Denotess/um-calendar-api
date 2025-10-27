@@ -1,0 +1,29 @@
+# Environment variables (CRITICAL - contains your API token!)
+.env
+
+# Generated calendar files (fetched automatically by the app)
+calendars/
+calendarsMeta.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment (if you use one)
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
